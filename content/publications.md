@@ -1,5 +1,14 @@
 # Publications
 
+title: Near-Optimal Online Metric Matching on Δ-ary HST
+authors: Parth Gor; Sourya Roy; Kasturi Varadarajan
+venue: SOFSEM 2027
+year: 2027
+link: https://arxiv.org/abs/2609.25292
+status: Accepted
+
+---
+
 title: A General Framework for Low Soundness Homomorphism Testing
 authors: Tushant Mittal; Sourya Roy
 venue: ITCS 2026
@@ -22,8 +31,8 @@ title: Approximating Minimum Dominating Set with Few Awake Rounds
 authors: Hongyan Ji; Shreyas Pai; Sriram V. Pemmaraju
 venue: DISC 2026
 year: 2026
-link: https://arxiv.org/abs/2608.19096
-status: Accepted
+link: https://doi.org/10.4230/LIPIcs.DISC.2026.53
+status: Published
 
 ---
 
@@ -42,15 +51,6 @@ venue: PODC 2026
 year: 2026
 link: https://doi.org/10.1145/3796701.3815944
 status: Published
-
----
-
-title: Near-Optimal Online Metric Matching on Δ-ary HST
-authors: Parth Gor; Sourya Roy; Kasturi Varadarajan
-venue: arXiv
-year: 2026
-link: https://arxiv.org/abs/2609.25292
-status: Preprint
 
 ---
 

@@ -66,7 +66,7 @@ status: Accepted
 
 Check the title, complete author list, venue, year, link, and University of Iowa affiliation before adding a publication.
 
-Use standard abbreviations for conference venues, such as `PODC 2026`, `ICDCN 2025`, or `AAMAS 2026`. Keep journal names written in full. The main publications page shows 2017–2026; earlier entries from this same file appear automatically under **Older publications**.
+Use standard abbreviations for conference venues, such as `PODC 2026`, `ICDCN 2025`, or `AAMAS 2026`. Keep journal names written in full. The main publications page shows publications from 2017 onward; earlier entries from this same file appear automatically under **Older publications**. Use the conference year for accepted papers, even when acceptance is announced the previous year.
 
 ## People
 

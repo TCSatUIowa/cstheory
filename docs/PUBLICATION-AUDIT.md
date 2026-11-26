@@ -2,6 +2,17 @@
 
 Reviewed September 16, 2026. The website now contains **189 verified publication records**, spanning 1997–2026. This is an expanded, checked bibliography, **not a claim of exhaustive coverage**. Some older records remain unresolved below. Conference and journal versions are separate records when separately published; the count is not a count of distinct research projects.
 
+## November 26, 2026 update
+
+- **Near-Optimal Online Metric Matching on Δ-ary HST**: the [official SOFSEM 2027 accepted-paper list](https://sofsem2027.conf.uoi.gr/index.php?id=accepted-papers) confirms Parth Gor, Sourya Roy, and Kasturi Varadarajan. Updated the existing publication to **SOFSEM 2027, Accepted**, grouped under the conference year 2027; retained the [arXiv paper link](https://arxiv.org/abs/2609.25292). This replaces its preprint entry rather than creating a duplicate. The news item is dated November 26, the date added to this website; an individual acceptance-notification date was not verified.
+- **Approximating Minimum Dominating Set with Few Awake Rounds**: the [publisher record](https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.DISC.2026.53) verifies publication on November 2, 2026, the three authors, and Iowa affiliations for Ji and Pemmaraju. Updated its existing record to Published and the proceedings DOI, and added a dated publication announcement.
+- [Hongyan Ji's news](https://hongyanji.github.io/#news) dates the DISC special-issue submission invitation to October 6, 2026. Added the invitation as research news; it is not journal acceptance or an additional publication record. The same page dates the TCS publication announcement to September 8, so corrected that news item's former September 5 date.
+- Added the theory-group postdoctoral opening using the [October 7 departmental announcement](https://cs.uiowa.edu/news/2026/10) and [current job description](https://cs.uiowa.edu/jobs). The position concerns distributed and parallel sampling with Pemmaraju and Roy.
+- [Sourya Roy's current page](https://sra2.github.io/souryar/) advertises one PhD opening for Fall 2027. Added it as an opportunity dated November 26, when posted to this website; the source does not give an announcement date.
+- The existing August 10 NSF grant item remains accurate according to the [original departmental article](https://cs.uiowa.edu/news/2026/08/pemmaraju-roy-nsf-2026). The [September 28 CLAS coverage](https://clas.uiowa.edu/news/2026/09/nearly-1-million-awarded-nsf-grant-computer-science-faculty-distributed-computing) describes the same grant, so it was not added as a second award.
+
+Also checked the public faculty pages, current student pages, and recent departmental news. No further new Iowa-affiliated paper acceptance was verified in the sources consulted. Some pages are archived or inaccessible; this is not an exhaustive publication audit. In particular, results for the Erfan Mirzaei at IIT/ELLIS are unrelated to the Iowa student and were excluded.
+
 ## Scope and inclusion rule
 
 The review covers the four current faculty, seven current students, and all 21 alumni currently listed in `content/people/`. Include a paper when at least one of those people has a documented University of Iowa affiliation on the paper, its publisher metadata, or a relevant institutional record. Joint affiliations count. An alumnus's subsequent paper can also qualify through a current Iowa group coauthor; it does not imply that the alumnus was still at Iowa. Papers from unrelated namesakes, or work solely at other institutions, do not qualify.
@@ -14,7 +25,7 @@ This is a manual, evidence-based snapshot. No live Google Scholar scraping or au
 
 - **Faster Set Cover in the MPC Model (TCS)**: Hongyan Ji, Shreyas Pai, Sriram V. Pemmaraju, and Joshua Sobel. Sukumar Ghosh is not an author of this paper. The news item now links to [the journal DOI](https://doi.org/10.1016/j.tcs.2026.116238); the separately published [ICDCN 2025 paper](https://doi.org/10.1145/3700838.3700861) is also listed. Ghosh remains on older papers where he actually is a coauthor.
 - The ICDCN award news now specifies **the Distributed Computing track**, and includes the authors. [Ji's dated news](https://hongyanji.github.io/) verifies the award and both 2026 acceptance announcements.
-- The DISC 2026 minimum dominating set item uses the [paper's arXiv link](https://arxiv.org/abs/2608.19096), with Ji, Pai, and Pemmaraju as authors.
+- The DISC 2026 minimum dominating set item uses the [proceedings DOI](https://doi.org/10.4230/LIPIcs.DISC.2026.53), with Ji, Pai, and Pemmaraju as authors; its status was updated to Published on November 26.
 - The PODC 2022 ruling sets publication is identified as a **Brief Announcement**, matching the publisher record.
 - The risk-sensitive policy-gradient journal article is grouped under **2025**, the journal publication year, rather than the year embedded in its DOI.
 - Removed malformed percent-encoded punctuation, a footnote marker accidentally attached to Erik Krohn's name, all-capital author exports, and the joined text “planark-means”.
@@ -55,7 +66,6 @@ These are candidates, not confirmed omissions from the Iowa-affiliated bibliogra
 | Low-communication leader election, SSS 2013, DOI 10.1007/978-3-319-03089-0_26 | Primary affiliation check for Andrew Berns's later conference paper. |
 | Inferring Realistic Intra-Hospital Contact Networks, SocialCom 2012, DOI 10.1109/SocialCom-PASSAT.2012.113 | Full author list and affiliation verification. |
 | Additional CompEpi workshop papers and healthcare conference abstracts | Reconcile workshop/conference versions, complete author lists, dates, and paper-level Iowa affiliations; avoid counting the same abstract twice. |
-| Parth Gor | No qualifying authored publication could be verified from the accessible sources. Reading-group presentations of other authors' papers are not evidence of authorship. |
 
 This queue is not guaranteed to enumerate every missing historical paper. The author searches included initials and name variants, but incomplete archives, namesakes, and inaccessible publications prevent an exhaustive claim.
 
@@ -75,7 +85,7 @@ For each entry below, the citation link is the public paper link and the source 
 
 - **A General Framework for Low Soundness Homomorphism Testing** — ITCS 2026. [Citation](https://doi.org/10.4230/LIPIcs.ITCS.2026.103); [affiliation source](https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.ITCS.2026.103). University of Iowa affiliation checked in author details or first page of the proceedings PDF.
 - **A theoretical model of flock formation to understand trade‐offs between cooperation and competition** — Ecosphere. [Citation](https://doi.org/10.1002/ecs2.70535); [affiliation source](https://api.crossref.org/works/10.1002/ecs2.70535). Mehrdad Moharrami: Department of Computer Science University of Iowa Iowa City Iowa USA
-- **Approximating Minimum Dominating Set with Few Awake Rounds** — DISC 2026. [Citation](https://arxiv.org/abs/2608.19096); [affiliation source](https://arxiv.org/html/2608.19096v1). Ji and Pemmaraju: University of Iowa. Acceptance announced on Ji’s and Pemmaraju’s pages.
+- **Approximating Minimum Dominating Set with Few Awake Rounds** — DISC 2026. [Citation](https://doi.org/10.4230/LIPIcs.DISC.2026.53); [affiliation source](https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.DISC.2026.53). Ji and Pemmaraju: University of Iowa. Published November 2, 2026.
 - **Faster set cover in the MPC model** — Theoretical Computer Science. [Citation](https://doi.org/10.1016/j.tcs.2026.116238); [affiliation source](https://hongyanji.github.io/). Published while Hongyan Ji was an Iowa PhD student; publisher metadata supplies all four authors and the journal DOI. The conference paper independently lists Iowa affiliations for Ji, Pemmaraju and Sobel.
 - **Improved Bounds for Distributed Random Walks and Spanning Trees** — Proceedings of the ACM Symposium on Principles of Distributed Computing. [Citation](https://doi.org/10.1145/3796701.3815944); [affiliation source](https://api.crossref.org/works/10.1145/3796701.3815944). Sriram Pemmaraju: University of Iowa, Iowa City, USA; Sourya Roy: University of Iowa, Iowa City, USA; Joshua Z. Sobel: University of Iowa, Iowa City, USA
 - **Low Soundness Linearity Testing on the Half-Slice** — arXiv. [Citation](https://arxiv.org/abs/2605.26450); [affiliation source](https://arxiv.org/html/2605.26450v1). Larsen and Roy: University of Iowa.
