@@ -15,6 +15,14 @@ link: https://sra2.github.io/souryar/
 
 ---
 
+date: 2026-11-20
+type: Colloquium
+title: A topological framework for studying dimensionality of data and applications
+link: https://events.uiowa.edu/event/40344
+speaker: Kaave Hosseini · University of Rochester · 140 Schaeffer Hall
+
+---
+
 date: 2026-11-02
 type: Publication
 title: Approximating Minimum Dominating Set with Few Awake Rounds published at DISC 2026
