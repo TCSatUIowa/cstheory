@@ -1,8 +1,24 @@
 # Past news and events
 
+date: 2026-12-27
+type: Publication
+title: Testing Group Characters in Hamming Distance accepted at STACS 2027
+link: https://events.gwdg.de/event/1460/page/471-accepted-papers
+authors: Tushant Mittal; Sourya Roy; Parth Gor
+
+---
+
+date: 2026-12-04
+type: Colloquium
+title: Toward Faster Algebraic Computation: An Isomorphism Perspective
+link: https://events.uiowa.edu/event/40529
+speaker: Xiaorui Sun · University of Illinois Chicago · 3:30–4:30 p.m. · 140 Schaeffer Hall
+
+---
+
 date: 2026-11-26
 type: Publication
-title: Near-Optimal Online Metric Matching on Δ-ary HST accepted at SOFSEM 2027
+title: Near-Optimal Online Metric Matching on Δ-ary HSTs accepted at SOFSEM 2027
 link: https://sofsem2027.conf.uoi.gr/index.php?id=accepted-papers
 authors: Parth Gor; Sourya Roy; Kasturi Varadarajan
 
@@ -23,11 +39,35 @@ speaker: Kaave Hosseini · University of Rochester · 140 Schaeffer Hall
 
 ---
 
+date: 2026-11-12
+type: Publication
+title: Enhancing Contrastive Representation Learning on Bipartite Graphs with Dynamic Adversarial Perturbation published at SDM 2026
+link: https://doi.org/10.1137/1.9781611979329.16
+authors: Erfan Mirzaei; Kishlay Jha
+
+---
+
+date: 2026-11-06
+type: Publication
+title: Data-Driven Near-Optimal Regional Epidemic Surveillance published at CIKM 2026
+link: https://doi.org/10.1145/3799682.3841066
+authors: Rares-Mihail Neagu; Jeffrey Keithley; Xin Zan; Sriram Pemmaraju; Bijaya Adhikari
+
+---
+
 date: 2026-11-02
 type: Publication
 title: Approximating Minimum Dominating Set with Few Awake Rounds published at DISC 2026
 link: https://doi.org/10.4230/LIPIcs.DISC.2026.53
 authors: Hongyan Ji; Shreyas Pai; Sriram V. Pemmaraju
+
+---
+
+date: 2026-10-26
+type: Publication
+title: Workroom contact networks: implications for COVID-19 and other respiratory infections published in Infection Control & Hospital Epidemiology
+link: https://doi.org/10.1017/ice.2026.10401
+authors: Alec W. Hanson; Nicholas J. Evans; Sriram V. Pemmaraju; Michael-Sean Ossai; D. M. Hasibul Hasan; Ted Herman; Manish Suneja; Shelby L. Francis; Alberto M. Segre; Philip M. Polgreen
 
 ---
 
@@ -42,7 +82,7 @@ speaker: Rocco Servedio · Columbia University · 3:30–4:30 p.m. · 140 Schaef
 date: 2026-10-07
 type: Opportunity
 title: Theory group invites applications for a postdoctoral fellow in distributed and parallel random sampling
-link: https://cs.uiowa.edu/jobs
+link: https://jobs.uiowa.edu/job/iowa-city/postdoctoral-scholar/49406/104679507968
 
 ---
 
@@ -98,6 +138,14 @@ type: Colloquium
 title: A Hessian View of Fine-tuning, Task Attribution, and Reinforcement Learning: Three Vignettes in Modern Machine Learning
 link: https://cs.uiowa.edu/event/35582/0
 speaker: Hongyang R. Zhang · Northeastern University
+
+---
+
+date: 2025-10-15
+type: Publication
+title: The Design and Analysis of Algorithmic Vaccine Allocation Frameworks published in the AIES 2025 Student Abstracts track
+link: https://doi.org/10.1609/aies.v8i3.36785
+authors: Jeffrey Keithley
 
 ---
 

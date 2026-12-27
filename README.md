@@ -64,7 +64,7 @@ status: Accepted
 ---
 ```
 
-Check the title, complete author list, venue, year, link, and University of Iowa affiliation before adding a publication.
+Check the title, complete author list, venue, year, link, and University of Iowa affiliation before adding a publication. New additions should include a current group faculty member or student with a documented Iowa affiliation. Do not add alumni-only work; papers coauthored with a current group member still qualify.
 
 Use standard abbreviations for conference venues, such as `PODC 2026`, `ICDCN 2025`, or `AAMAS 2026`. Keep journal names written in full. The main publications page shows publications from 2017 onward; earlier entries from this same file appear automatically under **Older publications**. Use the conference year for accepted papers, even when acceptance is announced the previous year.
 

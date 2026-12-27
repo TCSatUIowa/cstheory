@@ -4,7 +4,7 @@ name: Joshua Z. Sobel
 advisor: Sriram Pemmaraju
 year: 2026
 website: https://joshzsobel.com/
-current: Incoming Postdoctoral Researcher with Ami Paz · LISN, CNRS & Université Paris-Saclay
+current: Postdoctoral Researcher with Ami Paz · LISN, CNRS & Université Paris-Saclay
 
 ---
 
@@ -81,7 +81,7 @@ current: Software Engineer · Google
 name: Mauricio Monsalve
 advisor: Sriram Pemmaraju
 year: 2015
-website: https://mauriciomonsalve.wordpress.com/
+website: https://www.mauriciomonsalve.cl/
 current: Postdoctoral Scholar · CIGIDEN
 
 ---

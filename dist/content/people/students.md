@@ -2,7 +2,7 @@
 
 name: Hongyan Ji
 advisor: Sriram Pemmaraju
-research: Distributed systems, distributed graph algorithms
+research: Distributed and parallel graph algorithms
 website: https://hongyanji.github.io
 image: /assets/people/hongyan-ji.jpg
 
@@ -41,5 +41,5 @@ website: https://cs.uiowa.edu/people/brenden-latham
 
 name: Erfan Mirzaei
 advisor: Mehrdad Moharrami
-research: Deep learning, biomedical signal analysis
+research: Graph representation learning, deep learning, biomedical signal analysis
 website: https://cs.uiowa.edu/people/erfan-mirzaei

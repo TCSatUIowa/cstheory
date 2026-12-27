@@ -1,11 +1,47 @@
 # Publications
 
-title: Near-Optimal Online Metric Matching on Δ-ary HST
+title: Testing Group Characters in Hamming Distance
+authors: Tushant Mittal; Sourya Roy; Parth Gor
+venue: STACS 2027
+year: 2027
+link: https://events.gwdg.de/event/1460/page/471-accepted-papers
+status: Accepted
+
+---
+
+title: Near-Optimal Online Metric Matching on Δ-ary HSTs
 authors: Parth Gor; Sourya Roy; Kasturi Varadarajan
 venue: SOFSEM 2027
 year: 2027
 link: https://arxiv.org/abs/2609.25292
 status: Accepted
+
+---
+
+title: Enhancing Contrastive Representation Learning on Bipartite Graphs with Dynamic Adversarial Perturbation
+authors: Erfan Mirzaei; Kishlay Jha
+venue: SDM 2026
+year: 2026
+link: https://doi.org/10.1137/1.9781611979329.16
+status: Published
+
+---
+
+title: Data-Driven Near-Optimal Regional Epidemic Surveillance
+authors: Rares-Mihail Neagu; Jeffrey Keithley; Xin Zan; Sriram Pemmaraju; Bijaya Adhikari
+venue: CIKM 2026
+year: 2026
+link: https://doi.org/10.1145/3799682.3841066
+status: Published
+
+---
+
+title: Workroom contact networks: implications for COVID-19 and other respiratory infections
+authors: Alec W. Hanson; Nicholas J. Evans; Sriram V. Pemmaraju; Michael-Sean Ossai; D. M. Hasibul Hasan; Ted Herman; Manish Suneja; Shelby L. Francis; Alberto M. Segre; Philip M. Polgreen
+venue: Infection Control & Hospital Epidemiology
+year: 2026
+link: https://doi.org/10.1017/ice.2026.10401
+status: Published
 
 ---
 
@@ -86,6 +122,15 @@ authors: Jeffrey Keithley; Tinh Tran; Lucas Zach-Ryan; D. M. Hasibul Hasan; Brod
 venue: AAMAS 2026
 year: 2026
 link: https://doi.org/10.65109/glza7190
+status: Published
+
+---
+
+title: The Design and Analysis of Algorithmic Vaccine Allocation Frameworks
+authors: Jeffrey Keithley
+venue: AIES 2025 (Student Abstracts)
+year: 2025
+link: https://doi.org/10.1609/aies.v8i3.36785
 status: Published
 
 ---
